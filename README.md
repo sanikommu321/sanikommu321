@@ -51,7 +51,7 @@ A testable data-quality layer for catching common pipeline failures before downs
 
 ## Data note
 
-The current portfolio demos use synthetic or deterministic sample data unless a project explicitly says otherwise. The code is structured so that public datasets can be added without hiding assumptions. I am extending the portfolio with a CMS public claims/utilization analysis to demonstrate real-world healthcare data work.
+The current portfolio demos use synthetic or deterministic sample data unless a project explicitly says otherwise. The code is structured so that public datasets can be added without hiding assumptions. I also built CMS Claims Analytics around a real public CMS Medicare utilization/payment release to demonstrate real-world healthcare data work.
 
 ## Technical toolkit
 
