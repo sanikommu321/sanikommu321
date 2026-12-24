@@ -49,9 +49,15 @@ A testable data-quality layer for catching common pipeline failures before downs
 
 **Highlights:** schema contracts, null-rate thresholds, duplicate detection, severity classification, aggregate quality score, tests.
 
+### [CMS Claims Analytics — real public healthcare data](https://github.com/sanikommu321/cms-claims-analytics)
+
+An insurance-oriented analysis of the 2024 CMS Medicare Physician & Other Practitioners dataset.
+
+**Highlights:** 268,350-row public-data ingestion, reproducible payment estimates, top-procedure and state-level findings, chart artifact, and responsible-use limitations.
+
 ## Data note
 
-The current portfolio demos use synthetic or deterministic sample data unless a project explicitly says otherwise. The code is structured so that public datasets can be added without hiding assumptions. I also built CMS Claims Analytics around a real public CMS Medicare utilization/payment release to demonstrate real-world healthcare data work.
+The current portfolio demos use synthetic or deterministic sample data unless a project explicitly says otherwise. CMS Claims Analytics uses a real public CMS Medicare utilization/payment release; its README documents the source, calculations, observed findings, and limitations.
 
 ## Technical toolkit
 
