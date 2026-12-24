@@ -2,7 +2,7 @@
 
 # Krishna Reddy Sanikommu
 
-### Data Science • Machine Learning • Data Products
+### MS in Data Science • Machine Learning • Data Products
 
 I build practical, evidence-driven data products that connect machine learning, analytics, and reliable software engineering.
 
@@ -29,25 +29,29 @@ I value transparent assumptions, honest evaluation, clean documentation, and sys
 
 An evidence-first control room for incident triage, log evidence, runbook retrieval, and reliability analytics.
 
-**Highlights:** operational UI, searchable evidence, incident context, reliability metrics, safe client-side ingestion, GitHub Pages deployment.
+**Highlights:** operational UI, searchable evidence, incident context, reliability metrics, safe client-side ingestion, FastAPI slice, GitHub Pages deployment.
 
-### [ForecastFlow — demand forecasting](https://github.com/sanikommu321/incidentiq/tree/main/projects/forecastflow)
+### [ForecastFlow — demand forecasting](https://sanikommu321.github.io/incidentiq/projects/forecastflow/)
 
 A reproducible retail forecasting workflow with leakage-safe features and a service boundary.
 
 **Highlights:** seasonal-naive baseline, lag and rolling features, gradient-boosted model, MAE/RMSE/WAPE, FastAPI endpoint, deterministic sample data, tests.
 
-### [FairCredit — responsible risk modeling](https://github.com/sanikommu321/incidentiq/tree/main/projects/faircredit)
+### [FairCredit — responsible risk modeling](https://sanikommu321.github.io/incidentiq/projects/faircredit/)
 
 A credit-risk modeling workflow designed around evaluation and governance.
 
 **Highlights:** logistic regression, ROC-AUC evaluation, protected-group exclusion from training, selection-rate and TPR monitoring, reproducible tests.
 
-### [DataPulse — data quality observability](https://github.com/sanikommu321/incidentiq/tree/main/projects/datapulse)
+### [DataPulse — data quality observability](https://sanikommu321.github.io/incidentiq/projects/datapulse/)
 
 A testable data-quality layer for catching common pipeline failures before downstream use.
 
 **Highlights:** schema contracts, null-rate thresholds, duplicate detection, severity classification, aggregate quality score, tests.
+
+## Data note
+
+The current portfolio demos use synthetic or deterministic sample data unless a project explicitly says otherwise. The code is structured so that public datasets can be added without hiding assumptions. I am extending the portfolio with a CMS public claims/utilization analysis to demonstrate real-world healthcare data work.
 
 ## Technical toolkit
 
