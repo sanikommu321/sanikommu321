@@ -79,15 +79,9 @@ The current portfolio demos use synthetic or deterministic sample data unless a 
 - Portfolio: [IncidentIQ live site](https://sanikommu321.github.io/incidentiq/)
 - GitHub: [@sanikommu321](https://github.com/sanikommu321)
 
-
-
 ## Experience
 
-### Data Analyst (Contract), Axle IT Inc | Feb 2026 – Present
-
-Healthcare payer client. Built SQL and Python reporting on claims, eligibility, provider, and encounter data under CMS and Medicaid rules. Delivered Power BI and Tableau dashboards, data-lineage documentation, and UAT.
-
-### Data and Compliance Reporting Analyst, Tata Consultancy Services | [TCS start – end]
+### Data and Compliance Reporting Analyst, Tata Consultancy Services | May 2022 – Dec 2023
 
 Client: Applied Materials. Built 10+ compliance KPI dashboards, cut audit-prep time 25% and approval-cycle time 15%, and supervised 2 analysts.
 
