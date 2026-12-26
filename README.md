@@ -78,3 +78,20 @@ The current portfolio demos use synthetic or deterministic sample data unless a 
 - LinkedIn: [krishna-reddy-sanikommu](https://www.linkedin.com/in/krishna-reddy-sanikommu/)
 - Portfolio: [IncidentIQ live site](https://sanikommu321.github.io/incidentiq/)
 - GitHub: [@sanikommu321](https://github.com/sanikommu321)
+
+
+## Experience
+
+### Tata Consultancy Services (TCS)
+
+Analytics and data delivery experience across business reporting and data workflows.
+
+## Additional toolkit
+
+Power BI, Tableau, Databricks, Airflow, SQL, Python, pandas, NumPy, scikit-learn, FastAPI, pytest, GitHub Actions.
+
+## Certifications
+
+Microsoft Power BI Data Analyst (PL-300) and Databricks certification.
+
+[Resume](https://github.com/sanikommu321/sanikommu321/blob/main/RESUME.md)
