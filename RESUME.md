@@ -2,7 +2,7 @@
 
 ## Summary
 
-Compliance reporting and dashboards with SQL, Python, Power BI and Tableau, plus a public CMS Medicare claims project.
+Compliance reporting and dashboards with SQL, Python, Power BI, and Tableau, plus a public CMS Medicare claims project.
 
 ## Experience
 
