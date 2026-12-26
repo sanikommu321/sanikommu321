@@ -1,8 +1,8 @@
-# Krishna Reddy Sanikommu
+# Krishna Reddy Sanikommu — Data Analyst
 
-## Healthcare Data Analyst / Analytics Engineer
+## Summary
 
-Healthcare claims, eligibility, provider, and encounter reporting with SQL, Python, Power BI, and Tableau.
+Compliance reporting and dashboards with SQL, Python, Power BI and Tableau, plus a public CMS Medicare claims project.
 
 ## Experience
 
@@ -18,7 +18,7 @@ GPA: 3.8
 
 ## Selected projects
 
-- **CMS Claims Analytics** — real 2024 CMS Medicare Physician & Other Practitioners public-use data; 268,350 rows; reproducible payment estimates and state/procedure analysis.
+- **CMS Claims Analytics** — analysis of the real 2024 CMS Medicare Physician & Other Practitioners public-use dataset, covering 268,350 rows.
 - **IncidentIQ** — incident triage, evidence search, runbook retrieval, and reliability analytics.
 - **ForecastFlow** — reproducible demand-forecasting workflow using deterministic synthetic data.
 - **FairCredit** — responsible-risk modeling workflow using deterministic synthetic applicant data.
