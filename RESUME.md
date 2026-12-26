@@ -1,6 +1,6 @@
 # Krishna Reddy Sanikommu — Data Analyst
 
-Portfolio: https://krishna-reddy-sanikommu-portfolio.tintedcup4096.chatgpt.site
+Portfolio: https://sanikommu321.github.io
 
 ## Summary
 
@@ -43,4 +43,4 @@ SQL · Python · pandas · NumPy · scikit-learn · Power BI · Tableau · Datab
 
 - [GitHub](https://github.com/sanikommu321)
 - [LinkedIn](https://www.linkedin.com/in/krishna-reddy-sanikommu/)
-- [Portfolio](https://krishna-reddy-sanikommu-portfolio.tintedcup4096.chatgpt.site)
+- [Portfolio](https://sanikommu321.github.io)
