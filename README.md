@@ -2,12 +2,12 @@
 
 # Krishna Reddy Sanikommu
 
-### MS in Data Science • Machine Learning • Data Products
+### Data Analyst • Compliance Reporting • BI
 
 I build practical, evidence-driven data products that connect machine learning, analytics, and reliable software engineering.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/krishna-reddy-sanikommu/)
-[![Portfolio](https://img.shields.io/badge/Portfolio-Explore%20projects-0e8f68?style=for-the-badge)](https://sanikommu321.github.io/incidentiq/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-Explore%20projects-0e8f68?style=for-the-badge)](https://krishna-reddy-sanikommu-portfolio.tintedcup4096.chatgpt.site)
 [![GitHub](https://img.shields.io/badge/GitHub-sanikommu321-181717?style=for-the-badge&logo=github)](https://github.com/sanikommu321)
 
 </div>
@@ -76,7 +76,7 @@ The current portfolio demos use synthetic or deterministic sample data unless a 
 ## Connect
 
 - LinkedIn: [krishna-reddy-sanikommu](https://www.linkedin.com/in/krishna-reddy-sanikommu/)
-- Portfolio: [IncidentIQ live site](https://sanikommu321.github.io/incidentiq/)
+- Portfolio: [Krishna Reddy Sanikommu — Data Analyst](https://krishna-reddy-sanikommu-portfolio.tintedcup4096.chatgpt.site)
 - GitHub: [@sanikommu321](https://github.com/sanikommu321)
 
 ## Experience
@@ -84,6 +84,10 @@ The current portfolio demos use synthetic or deterministic sample data unless a 
 ### Data and Compliance Reporting Analyst, Tata Consultancy Services | May 2022 – Dec 2023
 
 Client: Applied Materials. Built 10+ compliance KPI dashboards, cut audit-prep time 25% and approval-cycle time 15%, and supervised 2 analysts.
+
+### Data Analyst, Epsilon Infinity Services | Oct 2020 – Apr 2022
+
+Wrote SQL queries to pull, clean and join data, built Power BI and Excel reports that replaced manual tracking, and set up validation checks for missing and duplicate records.
 
 ## Education
 
