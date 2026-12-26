@@ -101,4 +101,4 @@ Power BI, Tableau, Databricks, Airflow, SQL, Python, pandas, NumPy, scikit-learn
 
 Microsoft Power BI Data Analyst (PL-300) and Databricks Certified Data Analyst Associate.
 
-[Resume](https://github.com/sanikommu321/sanikommu321/blob/main/RESUME.md)
+[Resume PDF](https://krishna-reddy-sanikommu-portfolio.tintedcup4096.chatgpt.site/Krishna_Sanikommu_Data_Analyst.pdf)
