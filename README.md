@@ -4,7 +4,7 @@
 
 ### Data Analyst • Compliance Reporting • BI
 
-I build practical, evidence-driven data products that connect machine learning, analytics, and reliable software engineering.
+I turn complex data into clear reporting and decision support using SQL, Python and Power BI.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/krishna-reddy-sanikommu/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Explore%20projects-0e8f68?style=for-the-badge)](https://krishna-reddy-sanikommu-portfolio.tintedcup4096.chatgpt.site)
@@ -99,6 +99,6 @@ Power BI, Tableau, Databricks, Airflow, SQL, Python, pandas, NumPy, scikit-learn
 
 ## Certifications
 
-Microsoft Power BI Data Analyst (PL-300) and Databricks certification.
+Microsoft Power BI Data Analyst (PL-300) and Databricks Certified Data Analyst Associate.
 
 [Resume](https://github.com/sanikommu321/sanikommu321/blob/main/RESUME.md)
