@@ -1,5 +1,7 @@
 # Krishna Reddy Sanikommu — Data Analyst
 
+Portfolio: https://krishna-reddy-sanikommu-portfolio.tintedcup4096.chatgpt.site
+
 ## Summary
 
 Compliance reporting and dashboards with SQL, Python, Power BI, and Tableau, plus a public CMS Medicare claims project.
