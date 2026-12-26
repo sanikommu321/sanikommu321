@@ -87,7 +87,7 @@ The current portfolio demos use synthetic or deterministic sample data unless a 
 
 Healthcare payer client. Built SQL and Python reporting on claims, eligibility, provider, and encounter data under CMS and Medicaid rules. Delivered Power BI and Tableau dashboards, data-lineage documentation, and UAT.
 
-### Data and Compliance Reporting Analyst, Tata Consultancy Services | Dates to confirm
+### Data and Compliance Reporting Analyst, Tata Consultancy Services | [TCS start – end]
 
 Client: Applied Materials. Built 10+ compliance KPI dashboards, cut audit-prep time 25% and approval-cycle time 15%, and supervised 2 analysts.
 
