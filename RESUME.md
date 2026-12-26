@@ -10,6 +10,10 @@ Compliance reporting and dashboards with SQL, Python, Power BI, and Tableau, plu
 
 Client: Applied Materials. Built 10+ compliance KPI dashboards, cut audit-prep time 25% and approval-cycle time 15%, and supervised 2 analysts.
 
+### Data Analyst, Epsilon Infinity Services | Oct 2020 – Apr 2022
+
+Wrote SQL queries to pull, clean and join data, built Power BI and Excel reports that replaced manual tracking, and set up validation checks for missing and duplicate records.
+
 ## Education
 
 ### MS in Data Science, Saint Peter's University | Nov 2025
