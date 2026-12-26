@@ -35,7 +35,7 @@ SQL · Python · pandas · NumPy · scikit-learn · Power BI · Tableau · Datab
 ## Certifications
 
 - Microsoft Power BI Data Analyst (PL-300)
-- Databricks certification
+- Databricks Certified Data Analyst Associate
 
 ## Links
 
