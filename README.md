@@ -80,11 +80,20 @@ The current portfolio demos use synthetic or deterministic sample data unless a 
 - GitHub: [@sanikommu321](https://github.com/sanikommu321)
 
 
+
 ## Experience
 
-### Tata Consultancy Services (TCS)
+### Data Analyst (Contract), Axle IT Inc | Feb 2026 – Present
 
-Analytics and data delivery experience across business reporting and data workflows.
+Healthcare payer client. Built SQL and Python reporting on claims, eligibility, provider, and encounter data under CMS and Medicaid rules. Delivered Power BI and Tableau dashboards, data-lineage documentation, and UAT.
+
+### Data and Compliance Reporting Analyst, Tata Consultancy Services | Dates to confirm
+
+Client: Applied Materials. Built 10+ compliance KPI dashboards, cut audit-prep time 25% and approval-cycle time 15%, and supervised 2 analysts.
+
+## Education
+
+MS in Data Science, Saint Peter's University | Nov 2025 | GPA 3.8
 
 ## Additional toolkit
 
